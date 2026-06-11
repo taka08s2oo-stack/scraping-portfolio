@@ -1,4 +1,5 @@
 *.json
 *.exe
 *.csv
+*.c
 __pycache__/
