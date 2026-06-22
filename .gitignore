@@ -3,3 +3,4 @@
 *.csv
 *.c
 __pycache__/
+news.db
